@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stardust Defender</title>
+    <style>
+        body {
+            background-color: #000;
+            color: #fff;
+            font-family: 'Courier New', Courier, monospace;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            margin: 0;
+            padding: 20px;
+        }
+        h1 {
+            color: #00ffaa;
+            text-shadow: 2px 2px #ff00de;
+        }
+        canvas {
+            background-color: #111;
+            border: 2px solid #00ffaa;
+        }
+        #game-info {
+            display: flex;
+            justify-content: space-between;
+            width: 800px;
+            font-size: 1.5em;
+            margin: 10px 0;
+        }
+        #high-scores {
+            margin-top: 20px;
+            width: 300px;
+            border: 1px solid #00ffaa;
+            padding: 10px;
+        }
+        #high-scores h2 {
+            margin-top: 0;
+            text-align: center;
+        }
+        #high-scores-list {
+            list-style: none;
+            padding: 0;
+        }
+        #high-scores-list li {
+            display: flex;
+            justify-content: space-between;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Stardust Defender</h1>
+
+    <div id="game-info">
+        <span id="score">Score: 0</span>
+        <span id="lives">Lives: 3</span>
+    </div>
+
+    <canvas id="gameCanvas" width="800" height="600"></canvas>
+
+    <div id="high-scores">
+        <h2>High Scores</h2>
+        <ol id="high-scores-list"></ol>
+    </div>
+
+    <script src="/static/game.js"></script>
+
+</body>
+</html>
